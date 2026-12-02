@@ -1,0 +1,13 @@
+Options -Indexes
+RewriteEngine On
+
+RewriteCond %{THE_REQUEST} \s/+.*?/backend(?:/|\s|\?) [NC]
+RewriteRule ^backend(?:/|$) - [F,L,NC]
+
+RewriteRule ^$ frontend/index.php [L]
+RewriteRule ^api/v1(?:/.*)?$ api/v1/index.php [QSA,L]
+RewriteRule ^assets/(.*)$ frontend/assets/$1 [L]
+RewriteRule ^style\.css$ frontend/style.css [L]
+RewriteRule ^setup_database\.php$ backend/setup_database.php [L]
+RewriteRule ^(auth|config)\.php$ backend/$1.php [L]
+RewriteRule ^(?!frontend/|backend/)(.+\.php)$ frontend/$1 [L]

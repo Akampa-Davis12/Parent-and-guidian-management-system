@@ -1,0 +1,12 @@
+{
+  "name": "pgms-website-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix mobile start",
+    "android": "npm --prefix mobile run android",
+    "ios": "npm --prefix mobile run ios",
+    "mobile:install": "npm --prefix mobile install",
+    "mobile:typecheck": "npm --prefix mobile run typecheck"
+  }
+}
